@@ -1,0 +1,29 @@
+{
+  "name": "islam-video-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bilingual (Arabic/English) Islamic storytelling shorts in the Lamplicht 2D style, built with Remotion",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts demo out/demo.mp4",
+    "voice:generate": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/generate-voice.mjs",
+    "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/validate-episode.test.mjs && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/timings.test.mjs && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/poses.test.mjs && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/new-episode.test.mjs",
+    "render:final": "node scripts/render-final.mjs",
+    "sounds:build": "node scripts/build-sounds.mjs",
+    "new-episode": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/new-episode.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.547",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.547"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.8.0"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}

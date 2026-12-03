@@ -1,0 +1,16 @@
+node_modules/
+out/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+public/audio/**/*.mp3
+public/audio/*.wav
+public/audio/*.timings.json
+!public/audio/.gitkeep
+# Raw Freesound previews (CC0), downloaded for auditioning; the trimmed picks live in public/sounds
+sound-cache/
+
+# Packaged skill (shared separately)
+*.skill
